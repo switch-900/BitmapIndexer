@@ -1,22 +1,22 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6129570,
-  "updatedAt": "2026-11-28T18:27:26.304Z",
+  "totalRelations": 6129693,
+  "updatedAt": "2026-12-01T21:30:50.873Z",
   "relationTypes": [
     {
       "id": "parents",
       "relation_type": "child",
-      "total_relations": 2568225,
-      "distinct_sources": 54158,
-      "distinct_targets": 2522170,
+      "total_relations": 2568344,
+      "distinct_sources": 54161,
+      "distinct_targets": 2522289,
       "file": "relationships/parents.json"
     },
     {
       "id": "delegates",
       "relation_type": "delegate",
-      "total_relations": 2388944,
-      "distinct_sources": 14760,
-      "distinct_targets": 2388944,
+      "total_relations": 2388947,
+      "distinct_sources": 14761,
+      "distinct_targets": 2388947,
       "file": "relationships/delegates.json"
     },
     {
@@ -30,9 +30,9 @@
     {
       "id": "reinscriptions",
       "relation_type": "reinscription",
-      "total_relations": 3368,
-      "distinct_sources": 606,
-      "distinct_targets": 3368,
+      "total_relations": 3369,
+      "distinct_sources": 607,
+      "distinct_targets": 3369,
       "file": "relationships/reinscriptions.json"
     }
   ]

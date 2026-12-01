@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T18:27:26.294Z",
+  "generated_at": "2026-12-01T21:30:50.858Z",
   "scan_complete": true,
-  "total_bitmaps": 977969,
-  "total_scanned": 977955,
-  "reinscribed_sat_count": 522,
-  "reinscribed_bitmap_count": 606,
-  "reinscription_count": 3368,
+  "total_bitmaps": 978039,
+  "total_scanned": 978025,
+  "reinscribed_sat_count": 523,
+  "reinscribed_bitmap_count": 607,
+  "reinscription_count": 3369,
   "bitmaps": [
     {
       "bitmap_number": 609,
@@ -20658,6 +20658,17 @@
           "inscription_id": "dd077264c77788f82003972d61ad65647782c5baad3041c3b9d130b91d290bf8i0",
           "block_height": 957646,
           "metadata": "Working with Fable 5 at Ultacode felt like being 5 years old again, playing with your dad — it reminded me that anything is possible if you want it badly enough."
+        }
+      ]
+    },
+    {
+      "bitmap_number": 977975,
+      "bitmap_inscription_id": "61756ddf779128bf1de560ff9cd3bd99514776f541407a0f2f648d090614d1f2i0",
+      "reinscriptions": [
+        {
+          "inscription_id": "eeb8e5af8b422573e1a9ae1ba820997a7aacc6dc9e7c37153498b6469b1a86a8i12",
+          "block_height": 927740,
+          "metadata": null
         }
       ]
     }
