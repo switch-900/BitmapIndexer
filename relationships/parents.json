@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54174,
-  "total_relations": 2568697,
-  "distinct_targets": 2522642,
-  "updatedAt": "2026-12-02T01:04:25.304Z",
+  "total_relations": 2568705,
+  "distinct_targets": 2522650,
+  "updatedAt": "2026-12-02T01:13:44.738Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -679,7 +679,7 @@
       "title": "Parent (76 children)",
       "title_source": "content",
       "height": 945891,
-      "relation_count": 6168,
+      "relation_count": 6174,
       "content_type": "image/png"
     },
     {
@@ -131003,6 +131003,14 @@
       "content_type": "image/png"
     },
     {
+      "id": "9d1da99caec6afbf69b89bdafdc0a7ab679c6dd67920f7b38d3a3fd116d0e21fi0",
+      "title": "Parent (2 children)",
+      "title_source": "content",
+      "height": 969569,
+      "relation_count": 3,
+      "content_type": "text/html"
+    },
+    {
       "id": "9d3323eee3c034e3fbbc7e94cab47ba0a8a972302361d91cd8d01318b6509332i0",
       "title": "Parent (3 children)",
       "title_source": "content",
@@ -132801,6 +132809,14 @@
       "height": 936166,
       "relation_count": 3,
       "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "id": "be36b7690b05a032067af7ac7148638cefb177097f27c244acbb05600601b6c2i0",
+      "title": "Parent (2 children)",
+      "title_source": "content",
+      "height": 974029,
+      "relation_count": 3,
+      "content_type": "image/avif"
     },
     {
       "id": "beac6419c199e75f5daf4624c55b0dc21e32f05925f03a9a6a28b6fed78da93ei0",
@@ -174275,14 +174291,6 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
-      "id": "9d1da99caec6afbf69b89bdafdc0a7ab679c6dd67920f7b38d3a3fd116d0e21fi0",
-      "title": "Parent (2 children)",
-      "title_source": "content",
-      "height": 969569,
-      "relation_count": 2,
-      "content_type": "text/html"
-    },
-    {
       "id": "9d332236ed73da52a0f107ad8a940944f2b718d6544677ea298faa7e50d61dafi0",
       "title": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" width=\"500\" zoomAndPan=\"magnify\" viewBox=\"0 0 375 374.999991\" height=\"500\" preserveAspectRatio=\"xMidYMid meet\" versio",
       "title_source": "content",
@@ -180809,14 +180817,6 @@
       "height": 866966,
       "relation_count": 2,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "be36b7690b05a032067af7ac7148638cefb177097f27c244acbb05600601b6c2i0",
-      "title": "Parent (2 children)",
-      "title_source": "content",
-      "height": 974029,
-      "relation_count": 2,
-      "content_type": "image/avif"
     },
     {
       "id": "be38f6210fab92a91a4d1dad09ae29c41ae846263debd4ab9ba98680c85fc7c9i0",
