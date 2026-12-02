@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54177,
-  "total_relations": 2568711,
-  "distinct_targets": 2522656,
-  "updatedAt": "2026-12-02T08:59:05.843Z",
+  "total_relations": 2568712,
+  "distinct_targets": 2522657,
+  "updatedAt": "2026-12-02T09:08:46.970Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -2799,7 +2799,7 @@
       "title": "Parent (1 children)",
       "title_source": "content",
       "height": 972239,
-      "relation_count": 845,
+      "relation_count": 847,
       "content_type": "image/svg+xml"
     },
     {
@@ -5419,6 +5419,14 @@
       "content_type": "text/html"
     },
     {
+      "id": "3539810dccf00c7ff30dab18252f6ad30325d46093ebb9a1163296640cd997f0i0",
+      "title": "Parent (202 children)",
+      "title_source": "content",
+      "height": 951711,
+      "relation_count": 256,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "3540ae8d5a7e5ed97f2f6452d0933b1351e5d5e7b9b04bccb291e14111b0b101i0",
       "title": "AudioGNARLS – Grey Luxe",
       "title_source": "content",
@@ -5503,14 +5511,6 @@
       "title": "Parent (255 children)",
       "title_source": "content",
       "height": 869677,
-      "relation_count": 255,
-      "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "3539810dccf00c7ff30dab18252f6ad30325d46093ebb9a1163296640cd997f0i0",
-      "title": "Parent (202 children)",
-      "title_source": "content",
-      "height": 951711,
       "relation_count": 255,
       "content_type": "text/plain;charset=utf-8"
     },
