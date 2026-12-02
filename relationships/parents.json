@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54179,
-  "total_relations": 2568719,
-  "distinct_targets": 2522664,
-  "updatedAt": "2026-12-02T14:48:26.990Z",
+  "total_relations": 2568726,
+  "distinct_targets": 2522671,
+  "updatedAt": "2026-12-02T14:55:48.428Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -1623,7 +1623,7 @@
       "title": "Parent (23 children)",
       "title_source": "content",
       "height": 975978,
-      "relation_count": 2126,
+      "relation_count": 2127,
       "content_type": "application/json"
     },
     {
@@ -1839,7 +1839,7 @@
       "title": "Parent (55 children)",
       "title_source": "content",
       "height": 972977,
-      "relation_count": 2014,
+      "relation_count": 2015,
       "content_type": "application/json"
     },
     {
@@ -3295,7 +3295,7 @@
       "title": "Parent (449 children)",
       "title_source": "content",
       "height": 837179,
-      "relation_count": 613,
+      "relation_count": 614,
       "content_type": "text/plain;charset=utf-8"
     },
     {
@@ -3515,6 +3515,14 @@
       "content_type": "image/webp"
     },
     {
+      "id": "2125ef67c2e3398d7e2227bac3d7c7f410d2cc545807616a76ee8027d3666ddci0",
+      "title": "Parent (285 children)",
+      "title_source": "content",
+      "height": 929411,
+      "relation_count": 523,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "6588da48bc0a3ba11957e932a5d5c9764cc4845146f267e861c53576a5563f11i0",
       "title": "Parent (523 children)",
       "title_source": "content",
@@ -3528,14 +3536,6 @@
       "title_source": "content",
       "height": 943754,
       "relation_count": 523,
-      "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "2125ef67c2e3398d7e2227bac3d7c7f410d2cc545807616a76ee8027d3666ddci0",
-      "title": "Parent (285 children)",
-      "title_source": "content",
-      "height": 929411,
-      "relation_count": 522,
       "content_type": "text/plain;charset=utf-8"
     },
     {
@@ -3923,20 +3923,20 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "4d16653627c8609161425ac9f24b5fe6b02ca804bf6739c35aebe9db03d358aai0",
+      "title": "Parent (280 children)",
+      "title_source": "content",
+      "height": 837151,
+      "relation_count": 449,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "f6df0ef987c6a80f163592008af2b33910469289b686929fb8f0f37a1d46f167i0",
       "title": "899995.bitmap",
       "title_source": "content",
       "height": 899995,
       "relation_count": 449,
       "content_type": "text/plain"
-    },
-    {
-      "id": "4d16653627c8609161425ac9f24b5fe6b02ca804bf6739c35aebe9db03d358aai0",
-      "title": "Parent (280 children)",
-      "title_source": "content",
-      "height": 837151,
-      "relation_count": 448,
-      "content_type": "text/plain;charset=utf-8"
     },
     {
       "id": "592e10ddbed6bfaf8d9bf36756a4050b6582f71b16eb2df688df9a7d5616d29ai1",
@@ -4659,6 +4659,14 @@
       "content_type": "image/png"
     },
     {
+      "id": "cb04b13412ed9513a5866d2da49b6eff5792e97e8311063eb37786c6fb33b767i0",
+      "title": "Parent (41 children)",
+      "title_source": "content",
+      "height": 940999,
+      "relation_count": 332,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "d30a35910fdb73c1eb97b6b06fe70c8c0dd40b621e7fe6f1bbeab9ac4616356fi1",
       "title": "<head>",
       "title_source": "content",
@@ -4679,14 +4687,6 @@
       "title": "Parent (331 children)",
       "title_source": "content",
       "height": 874103,
-      "relation_count": 331,
-      "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "cb04b13412ed9513a5866d2da49b6eff5792e97e8311063eb37786c6fb33b767i0",
-      "title": "Parent (41 children)",
-      "title_source": "content",
-      "height": 940999,
       "relation_count": 331,
       "content_type": "text/plain;charset=utf-8"
     },
@@ -5699,6 +5699,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "3698a07f3bab12169df89b5bdceed2274cf6aa556c31500a26512e9a02f0a92ai0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 950492,
+      "relation_count": 231,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "592e10ddbed6bfaf8d9bf36756a4050b6582f71b16eb2df688df9a7d5616d29ai9",
       "title": "29.245307.bitmap",
       "title_source": "content",
@@ -5721,14 +5729,6 @@
       "height": 852495,
       "relation_count": 231,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "3698a07f3bab12169df89b5bdceed2274cf6aa556c31500a26512e9a02f0a92ai0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 950492,
-      "relation_count": 230,
-      "content_type": "text/plain;charset=utf-8"
     },
     {
       "id": "59f72e8943e8ca02f2f5bfabd2f5ec81e655790a45360ce6e22708f9600a9127i0",
