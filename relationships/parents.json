@@ -5,10 +5,10 @@
     "title": "Parents",
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
-  "count": 54177,
-  "total_relations": 2568717,
-  "distinct_targets": 2522662,
-  "updatedAt": "2026-12-02T10:27:26.841Z",
+  "count": 54178,
+  "total_relations": 2568718,
+  "distinct_targets": 2522663,
+  "updatedAt": "2026-12-02T10:38:55.256Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -244649,6 +244649,14 @@
       "height": 953605,
       "relation_count": 1,
       "content_type": "application/json"
+    },
+    {
+      "id": "3b8d145a42a54c40b25cf21eae4d5de9ae85a30c0557d6d14cf99e76ecdb9647i0",
+      "title": "Parent (1 children)",
+      "title_source": "unknown",
+      "height": 978441,
+      "relation_count": 1,
+      "content_type": "text/plain;charset=utf-8"
     },
     {
       "id": "3b8dfec3e2a12761cee3d5803e68313ebcaa97dec69a78dbdee886e132f208e6i0",
