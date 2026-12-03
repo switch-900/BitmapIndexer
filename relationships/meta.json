@@ -1,7 +1,7 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6130230,
-  "updatedAt": "2026-12-03T10:20:15.198Z",
+  "totalRelations": 6130231,
+  "updatedAt": "2026-12-03T10:39:44.648Z",
   "relationTypes": [
     {
       "id": "parents",
@@ -14,9 +14,9 @@
     {
       "id": "delegates",
       "relation_type": "delegate",
-      "total_relations": 2389054,
-      "distinct_sources": 14764,
-      "distinct_targets": 2389054,
+      "total_relations": 2389055,
+      "distinct_sources": 14765,
+      "distinct_targets": 2389055,
       "file": "relationships/delegates.json"
     },
     {
