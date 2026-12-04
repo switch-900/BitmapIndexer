@@ -5,10 +5,10 @@
     "title": "Parents",
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
-  "count": 54185,
-  "total_relations": 2568781,
-  "distinct_targets": 2522726,
-  "updatedAt": "2026-12-04T01:40:16.434Z",
+  "count": 54186,
+  "total_relations": 2568782,
+  "distinct_targets": 2522727,
+  "updatedAt": "2026-12-04T01:47:14.322Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -417183,6 +417183,14 @@
       "title": "39741.bitmap",
       "title_source": "content",
       "height": 795108,
+      "relation_count": 1,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "id": "ef937721b721f70cf6310209b494ae5988583c748ff324503c3952b4f4ef6574i0",
+      "title": "Geometry courtroom",
+      "title_source": "content",
+      "height": 977989,
       "relation_count": 1,
       "content_type": "text/plain;charset=utf-8"
     },
