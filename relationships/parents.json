@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54186,
-  "total_relations": 2568840,
-  "distinct_targets": 2522785,
-  "updatedAt": "2026-12-04T17:23:01.555Z",
+  "total_relations": 2568841,
+  "distinct_targets": 2522786,
+  "updatedAt": "2026-12-04T17:30:58.690Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -112683,6 +112683,14 @@
       "content_type": "model/gltf-binary"
     },
     {
+      "id": "b110a067cf58357ed9885a33967b6dfa6b821fe9d90602adcbf92d4743404f0fi0",
+      "title": "9.bitmap",
+      "title_source": "content",
+      "height": 792718,
+      "relation_count": 4,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "b462a70f0e2ccb7fd718eaa7a90a723e07576c39d7b51d8e1375e5559208c8b4i0",
       "title": "\"A person who never made a mistake never tried anything new.\"",
       "title_source": "content",
@@ -132321,14 +132329,6 @@
       "height": 877209,
       "relation_count": 3,
       "content_type": "image/jpeg"
-    },
-    {
-      "id": "b110a067cf58357ed9885a33967b6dfa6b821fe9d90602adcbf92d4743404f0fi0",
-      "title": "9.bitmap",
-      "title_source": "content",
-      "height": 792718,
-      "relation_count": 3,
-      "content_type": "text/plain;charset=utf-8"
     },
     {
       "id": "b30009ee093e41d07e896c45993ef8ac88938b1b162ab16a1643192f1b8e6757i2",
