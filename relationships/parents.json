@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54220,
-  "total_relations": 2571219,
-  "distinct_targets": 2525164,
-  "updatedAt": "2026-12-11T16:14:16.903Z",
+  "total_relations": 2571220,
+  "distinct_targets": 2525165,
+  "updatedAt": "2026-12-11T16:23:29.534Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -56363,6 +56363,14 @@
       "content_type": "image/jpeg"
     },
     {
+      "id": "b4b62be53d0eeaa7b5cd2d788c22a8a9cd830302843196e242306bcc39ebe70ci0",
+      "title": "Parent (6 children)",
+      "title_source": "content",
+      "height": 931009,
+      "relation_count": 12,
+      "content_type": "text/html"
+    },
+    {
       "id": "b8746446fd49b2ef233857846f051422b938369f743f9bc682820ef7f7d00aadi1319",
       "title": "Parent (12 children)",
       "title_source": "content",
@@ -59505,14 +59513,6 @@
       "height": 896495,
       "relation_count": 11,
       "content_type": "image/avif"
-    },
-    {
-      "id": "b4b62be53d0eeaa7b5cd2d788c22a8a9cd830302843196e242306bcc39ebe70ci0",
-      "title": "Parent (6 children)",
-      "title_source": "content",
-      "height": 931009,
-      "relation_count": 11,
-      "content_type": "text/html"
     },
     {
       "id": "b64ee6e09c92a80609f5e24e9d44b139c63b696f08732bdc4554512f20859d54i0",
