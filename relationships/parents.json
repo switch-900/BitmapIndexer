@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54220,
-  "total_relations": 2571220,
-  "distinct_targets": 2525165,
-  "updatedAt": "2026-12-11T16:47:00.285Z",
+  "total_relations": 2571222,
+  "distinct_targets": 2525167,
+  "updatedAt": "2026-12-11T16:57:26.451Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -9619,6 +9619,14 @@
       "content_type": null
     },
     {
+      "id": "6b09919e06af8c7f519e6f32dfe0d72e7cb3b49b8ffa9968868f0d0b875724bci0",
+      "title": "Parent (94 children)",
+      "title_source": "content",
+      "height": 777132,
+      "relation_count": 95,
+      "content_type": "image/webp"
+    },
+    {
       "id": "814bd221820497e0fd728e0c8298dff0b5e780077cc07affeeab61bb93416d84i0",
       "title": "Parent (95 children)",
       "title_source": "content",
@@ -9665,14 +9673,6 @@
       "height": 816515,
       "relation_count": 94,
       "content_type": "image/jpeg"
-    },
-    {
-      "id": "6b09919e06af8c7f519e6f32dfe0d72e7cb3b49b8ffa9968868f0d0b875724bci0",
-      "title": "Parent (94 children)",
-      "title_source": "content",
-      "height": 777132,
-      "relation_count": 94,
-      "content_type": "image/webp"
     },
     {
       "id": "77e35d3ac7e0667446c59333193aab2ab4e517cbce2b7d0c09afd24f2afe455ai0",
@@ -104491,6 +104491,14 @@
       "content_type": "image/svg+xml"
     },
     {
+      "id": "0725dc71095f9c6483bcca06b836b7e573da9646f9fbb453b4568d099258de6di0",
+      "title": "The Codex of INSCRIBOORS",
+      "title_source": "content",
+      "height": 977683,
+      "relation_count": 4,
+      "content_type": "text/html;charset=utf-8"
+    },
+    {
       "id": "075a2f5de1d417bd55daed127865023b98b46d40d35bf2b752335b3ec37be321i0",
       "title": "Parent (4 children)",
       "title_source": "content",
@@ -117017,14 +117025,6 @@
       "height": 842839,
       "relation_count": 3,
       "content_type": "image/png"
-    },
-    {
-      "id": "0725dc71095f9c6483bcca06b836b7e573da9646f9fbb453b4568d099258de6di0",
-      "title": "The Codex of INSCRIBOORS",
-      "title_source": "content",
-      "height": 977683,
-      "relation_count": 3,
-      "content_type": "text/html;charset=utf-8"
     },
     {
       "id": "07344ea93618e36ac4ba634b22215a693f4fe76cdf8e5f6d965fdf3e1000a35ei0",
