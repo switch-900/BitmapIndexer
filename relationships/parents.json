@@ -5,10 +5,10 @@
     "title": "Parents",
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
-  "count": 54218,
-  "total_relations": 2571139,
-  "distinct_targets": 2525084,
-  "updatedAt": "2026-12-11T05:38:31.219Z",
+  "count": 54219,
+  "total_relations": 2571161,
+  "distinct_targets": 2525106,
+  "updatedAt": "2026-12-11T05:49:13.374Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -3307,6 +3307,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
+      "title": "Parent (150 children)",
+      "title_source": "content",
+      "height": 955261,
+      "relation_count": 604,
+      "content_type": "image/avif"
+    },
+    {
       "id": "108128e422b53da395c97545416720dfba8fdeead5b495dd7e90923331502bfai0",
       "title": "Parent (594 children)",
       "title_source": "content",
@@ -3393,14 +3401,6 @@
       "height": 902485,
       "relation_count": 585,
       "content_type": "image/svg+xml"
-    },
-    {
-      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
-      "title": "Parent (150 children)",
-      "title_source": "content",
-      "height": 955261,
-      "relation_count": 584,
-      "content_type": "image/avif"
     },
     {
       "id": "f4d4424a1e52620ddc5a6d1f4b7afd29b6074650024dea92d2adfcd369ef3be7i0",
@@ -24763,6 +24763,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 35,
+      "content_type": "text/html"
+    },
+    {
       "id": "3ea5471982f35aa854b162f666e3134fe9403e910b7c25e52397da6a9c6d6fe7i1053",
       "title": "Parent (35 children)",
       "title_source": "content",
@@ -25369,14 +25377,6 @@
       "height": 874314,
       "relation_count": 34,
       "content_type": null
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 34,
-      "content_type": "text/html"
     },
     {
       "id": "3ea5471982f35aa854b162f666e3134fe9403e910b7c25e52397da6a9c6d6fe7i660",
@@ -387359,6 +387359,14 @@
       "title": "0rd0arcana.btc",
       "title_source": "content",
       "height": 960736,
+      "relation_count": 1,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "id": "d46ca5332c00b9eb55bed49c6c29806ae8873279afb1f87a30cd6f23ce385b83i0",
+      "title": "J'ai la peau douce",
+      "title_source": "content",
+      "height": 979483,
       "relation_count": 1,
       "content_type": "text/plain;charset=utf-8"
     },
