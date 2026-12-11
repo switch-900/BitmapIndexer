@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54219,
-  "total_relations": 2571194,
-  "distinct_targets": 2525139,
-  "updatedAt": "2026-12-11T09:00:35.063Z",
+  "total_relations": 2571196,
+  "distinct_targets": 2525141,
+  "updatedAt": "2026-12-11T09:08:56.477Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -12995,6 +12995,14 @@
       "content_type": null
     },
     {
+      "id": "1cd39cbdbc9f742445c868d94a1faef5cdd0040d396dff4232984168fc2e147di0",
+      "title": "Parent (3 children)",
+      "title_source": "content",
+      "height": 942408,
+      "relation_count": 63,
+      "content_type": "text/plain;charset=utf-8"
+    },
+    {
       "id": "273bb0e7cb1a1c2509a6d9226aa7845cd4d52ea8e14a410772d95233c8e35d62i232",
       "title": "Parent (63 children)",
       "title_source": "content",
@@ -13145,14 +13153,6 @@
       "height": 874265,
       "relation_count": 62,
       "content_type": null
-    },
-    {
-      "id": "1cd39cbdbc9f742445c868d94a1faef5cdd0040d396dff4232984168fc2e147di0",
-      "title": "Parent (3 children)",
-      "title_source": "content",
-      "height": 942408,
-      "relation_count": 62,
-      "content_type": "text/plain;charset=utf-8"
     },
     {
       "id": "273bb0e7cb1a1c2509a6d9226aa7845cd4d52ea8e14a410772d95233c8e35d62i1195",
@@ -123451,6 +123451,14 @@
       "content_type": null
     },
     {
+      "id": "44a319000d2e1cba53f99e96ac61d920f9e0d71bacf5b723216b6efc5bcf0ddfi0",
+      "title": "Parent (2 children)",
+      "title_source": "content",
+      "height": 907742,
+      "relation_count": 3,
+      "content_type": "text/html"
+    },
+    {
       "id": "44c9577fb5f10f0e8ed71954feffef984dba706201afc531b0c480ffdd78a9abi0",
       "title": "Parent (3 children)",
       "title_source": "content",
@@ -151521,14 +151529,6 @@
       "height": 852475,
       "relation_count": 2,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "44a319000d2e1cba53f99e96ac61d920f9e0d71bacf5b723216b6efc5bcf0ddfi0",
-      "title": "Parent (2 children)",
-      "title_source": "content",
-      "height": 907742,
-      "relation_count": 2,
-      "content_type": "text/html"
     },
     {
       "id": "44e15e286309a3a1caec7a18cb4ff88332d12a984f0ed72827285ee6f8e00a61i0",

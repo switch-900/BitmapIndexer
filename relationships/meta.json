@@ -1,14 +1,14 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6151124,
-  "updatedAt": "2026-12-11T09:01:19.332Z",
+  "totalRelations": 6151559,
+  "updatedAt": "2026-12-11T09:09:18.165Z",
   "relationTypes": [
     {
       "id": "parents",
       "relation_type": "child",
-      "total_relations": 2571194,
+      "total_relations": 2571196,
       "distinct_sources": 54219,
-      "distinct_targets": 2525139,
+      "distinct_targets": 2525141,
       "file": "relationships/parents.json"
     },
     {
@@ -22,9 +22,9 @@
     {
       "id": "galleries",
       "relation_type": "gallery",
-      "total_relations": 1187152,
-      "distinct_sources": 1191,
-      "distinct_targets": 907741,
+      "total_relations": 1187585,
+      "distinct_sources": 1192,
+      "distinct_targets": 908174,
       "file": "galleries/gallery-of-galleries.json"
     },
     {
