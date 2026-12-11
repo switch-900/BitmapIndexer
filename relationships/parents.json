@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54220,
-  "total_relations": 2571223,
-  "distinct_targets": 2525168,
-  "updatedAt": "2026-12-11T17:53:53.180Z",
+  "total_relations": 2571224,
+  "distinct_targets": 2525169,
+  "updatedAt": "2026-12-11T18:02:11.312Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -94739,6 +94739,14 @@
       "content_type": "application/json"
     },
     {
+      "id": "0725dc71095f9c6483bcca06b836b7e573da9646f9fbb453b4568d099258de6di0",
+      "title": "The Codex of INSCRIBOORS",
+      "title_source": "content",
+      "height": 977683,
+      "relation_count": 5,
+      "content_type": "text/html;charset=utf-8"
+    },
+    {
       "id": "08440898cbf38c3217c3701d0bca804d3343d40423085606d8087ac01ada1bd9i107",
       "title": "Parent (5 children)",
       "title_source": "content",
@@ -104489,14 +104497,6 @@
       "height": 969648,
       "relation_count": 4,
       "content_type": "image/svg+xml"
-    },
-    {
-      "id": "0725dc71095f9c6483bcca06b836b7e573da9646f9fbb453b4568d099258de6di0",
-      "title": "The Codex of INSCRIBOORS",
-      "title_source": "content",
-      "height": 977683,
-      "relation_count": 4,
-      "content_type": "text/html;charset=utf-8"
     },
     {
       "id": "075a2f5de1d417bd55daed127865023b98b46d40d35bf2b752335b3ec37be321i0",
