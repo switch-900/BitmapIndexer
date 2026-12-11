@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54219,
-  "total_relations": 2571165,
-  "distinct_targets": 2525110,
-  "updatedAt": "2026-12-11T08:17:04.756Z",
+  "total_relations": 2571166,
+  "distinct_targets": 2525111,
+  "updatedAt": "2026-12-11T08:26:13.204Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -134475,6 +134475,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "d1f523e4c70118c22b5adecf85c2dbd4d7eee12e804bd976e0153c300d21f3bfi0",
+      "title": "Taubenpost",
+      "title_source": "content",
+      "height": 979536,
+      "relation_count": 3,
+      "content_type": "text/html"
+    },
+    {
       "id": "d20360dc134f164aa47329102f6cd0108742004d01148c7f81e3a191784c5d8ei0",
       "title": "Parent (3 children)",
       "title_source": "content",
@@ -186009,14 +186017,6 @@
       "height": 959904,
       "relation_count": 2,
       "content_type": "image/svg+xml"
-    },
-    {
-      "id": "d1f523e4c70118c22b5adecf85c2dbd4d7eee12e804bd976e0153c300d21f3bfi0",
-      "title": "Taubenpost",
-      "title_source": "content",
-      "height": 979536,
-      "relation_count": 2,
-      "content_type": "text/html"
     },
     {
       "id": "d1f5a0e378eae550610432866c4d5cbccff7b771840be8886c4e52a370d70b8fi0",
