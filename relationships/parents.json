@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54231,
-  "total_relations": 2571576,
-  "distinct_targets": 2525521,
-  "updatedAt": "2026-12-12T22:45:18.078Z",
+  "total_relations": 2571579,
+  "distinct_targets": 2525524,
+  "updatedAt": "2026-12-12T22:59:24.391Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -10667,6 +10667,14 @@
       "content_type": "image/png"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 78,
+      "content_type": "text/html"
+    },
+    {
       "id": "394744d2db66c044be75edcc80de6c3b858c6f47571a379889cb8055b1d660c5i0",
       "title": "Parent (78 children)",
       "title_source": "content",
@@ -10873,14 +10881,6 @@
       "height": 886995,
       "relation_count": 77,
       "content_type": "image/jpeg"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 77,
-      "content_type": "text/html"
     },
     {
       "id": "3ea5471982f35aa854b162f666e3134fe9403e910b7c25e52397da6a9c6d6fe7i1355",
@@ -19331,6 +19331,14 @@
       "content_type": null
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 47,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "f064a60500e60139410da775a3ccd0be2188843b17eab4f048d725a42c58f405i0",
       "title": "Mo Hawagri Artist Logo for Ordinals Master Collection",
       "title_source": "content",
@@ -19705,14 +19713,6 @@
       "height": 923661,
       "relation_count": 46,
       "content_type": "image/avif"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 46,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "ea2fad700e804275be3149ee846fb0020a7a92832cdf546c6cbd14b63bd73240i0",
@@ -114907,6 +114907,14 @@
       "content_type": "image/webp"
     },
     {
+      "id": "daebfb00e0ca7d6e7472930bc08100af2b89f9bb670af9d92cbb26dffab8286ai133",
+      "title": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"1337 Zeros\" viewBox=\"0 0 320 320\" style=\"background-repeat:no-repeat;background-size:contain;background-position:",
+      "title_source": "content",
+      "height": 828513,
+      "relation_count": 4,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "db5f4a3db7d9154cada27b5269ddd1feab10ba78b3bb8251b6b11f4535a82a39i0",
       "title": "Parent (4 children)",
       "title_source": "content",
@@ -136273,14 +136281,6 @@
       "height": 794935,
       "relation_count": 3,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "daebfb00e0ca7d6e7472930bc08100af2b89f9bb670af9d92cbb26dffab8286ai133",
-      "title": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" id=\"1337 Zeros\" viewBox=\"0 0 320 320\" style=\"background-repeat:no-repeat;background-size:contain;background-position:",
-      "title_source": "content",
-      "height": 828513,
-      "relation_count": 3,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "dbca2cf382e8b335d3406bdd962b2bc1c0495197e1ef10e7f74c96af47103741i0",
