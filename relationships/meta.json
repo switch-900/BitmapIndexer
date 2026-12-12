@@ -1,22 +1,22 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6151874,
-  "updatedAt": "2026-12-12T13:14:38.045Z",
+  "totalRelations": 6151881,
+  "updatedAt": "2026-12-12T13:32:50.189Z",
   "relationTypes": [
     {
       "id": "parents",
       "relation_type": "child",
-      "total_relations": 2571412,
+      "total_relations": 2571416,
       "distinct_sources": 54227,
-      "distinct_targets": 2525357,
+      "distinct_targets": 2525361,
       "file": "relationships/parents.json"
     },
     {
       "id": "delegates",
       "relation_type": "delegate",
-      "total_relations": 2389416,
+      "total_relations": 2389419,
       "distinct_sources": 14785,
-      "distinct_targets": 2389416,
+      "distinct_targets": 2389419,
       "file": "relationships/delegates.json"
     },
     {
