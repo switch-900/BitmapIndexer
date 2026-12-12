@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54228,
-  "total_relations": 2571441,
-  "distinct_targets": 2525386,
-  "updatedAt": "2026-12-12T17:04:23.719Z",
+  "total_relations": 2571446,
+  "distinct_targets": 2525391,
+  "updatedAt": "2026-12-12T17:12:53.108Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -1839,7 +1839,7 @@
       "title": "Parent (55 children)",
       "title_source": "content",
       "height": 972977,
-      "relation_count": 2018,
+      "relation_count": 2019,
       "content_type": "application/json"
     },
     {
@@ -13955,6 +13955,14 @@
       "content_type": null
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 58,
+      "content_type": "text/html"
+    },
+    {
       "id": "4460f5ff3b94b02a246d509b91aa77a51320b18b3e23eebdd129b9d48e5a5822i656",
       "title": "Parent (58 children)",
       "title_source": "content",
@@ -14497,14 +14505,6 @@
       "height": 859666,
       "relation_count": 56,
       "content_type": "text/markdown;charset=utf-8"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 56,
-      "content_type": "text/html"
     },
     {
       "id": "39cd9eb6c9cabddd8242be493607c5f4f7d50bf6e30f3ea9b68b0658f8e3d946i0",
@@ -32803,6 +32803,14 @@
       "content_type": "image/jpeg"
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 26,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "efd213e7d36d8ed3268beff90beb4427f79a5941fcced60de8d3f3faf61f9355i0",
       "title": "Parent (6 children)",
       "title_source": "content",
@@ -34969,14 +34977,6 @@
       "height": 839933,
       "relation_count": 24,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 24,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
