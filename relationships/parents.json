@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54227,
-  "total_relations": 2571407,
-  "distinct_targets": 2525352,
-  "updatedAt": "2026-12-12T12:48:33.362Z",
+  "total_relations": 2571409,
+  "distinct_targets": 2525354,
+  "updatedAt": "2026-12-12T12:56:00.920Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -36107,6 +36107,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
+      "title": "BOLD RINGS — Previewer",
+      "title_source": "content",
+      "height": 978121,
+      "relation_count": 23,
+      "content_type": "text/html"
+    },
+    {
       "id": "f71768088373ef507af53b53490d09605737fd13823d0cfec8741f132d94b28bi1034",
       "title": "Parent (23 children)",
       "title_source": "content",
@@ -37289,14 +37297,6 @@
       "height": 848284,
       "relation_count": 22,
       "content_type": "text/plain"
-    },
-    {
-      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
-      "title": "BOLD RINGS — Previewer",
-      "title_source": "content",
-      "height": 978121,
-      "relation_count": 22,
-      "content_type": "text/html"
     },
     {
       "id": "fadec8f5c675dc12a6b7be26f70375b6f8f985955afc74581f7fcb3bc5e00962i0",
@@ -191009,6 +191009,14 @@
       "height": 826817,
       "relation_count": 2,
       "content_type": "image/webp"
+    },
+    {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 2,
+      "content_type": "image/svg+xml"
     },
     {
       "id": "e392d44fee65812a5b685d049936528fee018359e185eb8b979fbea3881f6c65i0",
@@ -410009,14 +410017,6 @@
       "height": 931032,
       "relation_count": 1,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 1,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "e3907112d940e7a896a95c02ba07585fcb1f0687eb7a30e20161c5d1ed4745fbi0",
