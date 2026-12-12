@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54227,
-  "total_relations": 2571423,
-  "distinct_targets": 2525368,
-  "updatedAt": "2026-12-12T14:14:50.670Z",
+  "total_relations": 2571426,
+  "distinct_targets": 2525371,
+  "updatedAt": "2026-12-12T14:22:33.936Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -29859,6 +29859,14 @@
       "content_type": null
     },
     {
+      "id": "6b1fab6a5dc5adcf3643698544fb4d06b51f4a3d996b729c0576a82ec796a0e1i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 972085,
+      "relation_count": 29,
+      "content_type": "image/avif"
+    },
+    {
       "id": "7456109367c2b3f8ccff3345c2676689231c6edaea7254211691675853de17d0i0",
       "title": "Parent (1 children)",
       "title_source": "content",
@@ -30601,14 +30609,6 @@
       "height": 874385,
       "relation_count": 28,
       "content_type": null
-    },
-    {
-      "id": "6b1fab6a5dc5adcf3643698544fb4d06b51f4a3d996b729c0576a82ec796a0e1i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 972085,
-      "relation_count": 28,
-      "content_type": "image/avif"
     },
     {
       "id": "7271fcca75e6ea1112cc84fb56a78a11d5ddb7c83f3ba5f45f17d1ce5b7ed8afi0",
@@ -60275,6 +60275,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 11,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "e6df4ae8390c8f10b859cbaff430956ad53ea7e747ac0bb972a0b4c8a40390f0i0",
       "title": "blessed",
       "title_source": "content",
@@ -64553,14 +64561,6 @@
       "height": 874280,
       "relation_count": 10,
       "content_type": null
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 10,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "e3911970fd397bd8835cd92e968bf87a9586247e5bfb4c946171fa2574f476afi0",
@@ -114275,6 +114275,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "d1f523e4c70118c22b5adecf85c2dbd4d7eee12e804bd976e0153c300d21f3bfi0",
+      "title": "Taubenpost",
+      "title_source": "content",
+      "height": 979536,
+      "relation_count": 4,
+      "content_type": "text/html"
+    },
+    {
       "id": "d2755b1488c1fedad3d0d4a0a3305dd22a7f93551810448613510e5904fd791ai101",
       "title": "Parent (4 children)",
       "title_source": "content",
@@ -134505,14 +134513,6 @@
       "height": 975318,
       "relation_count": 3,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "d1f523e4c70118c22b5adecf85c2dbd4d7eee12e804bd976e0153c300d21f3bfi0",
-      "title": "Taubenpost",
-      "title_source": "content",
-      "height": 979536,
-      "relation_count": 3,
-      "content_type": "text/html"
     },
     {
       "id": "d20360dc134f164aa47329102f6cd0108742004d01148c7f81e3a191784c5d8ei0",
