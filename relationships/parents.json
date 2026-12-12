@@ -5,10 +5,10 @@
     "title": "Parents",
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
-  "count": 54222,
+  "count": 54223,
   "total_relations": 2571274,
   "distinct_targets": 2525219,
-  "updatedAt": "2026-12-12T06:26:02.107Z",
+  "updatedAt": "2026-12-12T06:53:11.672Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -20579,6 +20579,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 43,
+      "content_type": "text/html"
+    },
+    {
       "id": "426e1fa2e9c5e830a8c7ab079425a01c5da0c7d5c90b28db79a742a5fe492c39i1",
       "title": "Parent (43 children)",
       "title_source": "content",
@@ -21089,14 +21097,6 @@
       "height": 833912,
       "relation_count": 42,
       "content_type": "image/webp"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 42,
-      "content_type": "text/html"
     },
     {
       "id": "33d3d47e0bb4a2b223faddd585a1744672f4e7437aebaa5a0277f77e692a49bdi0",
@@ -272433,6 +272433,14 @@
       "height": 863931,
       "relation_count": 1,
       "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "id": "56c6a9a18d4e936c516ec94980df2c6abeb3b68f140e0b9e77785ab05c606ccai0",
+      "title": "Parent (1 children)",
+      "title_source": "unknown",
+      "height": 979757,
+      "relation_count": 1,
+      "content_type": "text/html;charset=utf-8"
     },
     {
       "id": "56c6e58f188f0ae9888d4b6f061919c8df5f5c2e1a7f1a62c9eaee9f2b1503b0i0",
