@@ -5,10 +5,10 @@
     "title": "Parents",
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
-  "count": 54228,
-  "total_relations": 2571446,
-  "distinct_targets": 2525391,
-  "updatedAt": "2026-12-12T17:12:53.108Z",
+  "count": 54229,
+  "total_relations": 2571450,
+  "distinct_targets": 2525395,
+  "updatedAt": "2026-12-12T17:27:16.195Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -13523,6 +13523,14 @@
       "content_type": null
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 60,
+      "content_type": "text/html"
+    },
+    {
       "id": "3ea5471982f35aa854b162f666e3134fe9403e910b7c25e52397da6a9c6d6fe7i357",
       "title": "Parent (60 children)",
       "title_source": "content",
@@ -13953,14 +13961,6 @@
       "height": 874314,
       "relation_count": 58,
       "content_type": null
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 58,
-      "content_type": "text/html"
     },
     {
       "id": "4460f5ff3b94b02a246d509b91aa77a51320b18b3e23eebdd129b9d48e5a5822i656",
@@ -31963,6 +31963,14 @@
       "content_type": null
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 27,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "ede0286ddb9cc845bde6ac6ab09dbe5e47f18dfa0f76fd19b08759eeff54a0c7i0",
       "title": "Debauched",
       "title_source": "content",
@@ -32801,14 +32809,6 @@
       "height": 937555,
       "relation_count": 26,
       "content_type": "image/jpeg"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 26,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "efd213e7d36d8ed3268beff90beb4427f79a5941fcced60de8d3f3faf61f9355i0",
@@ -242713,6 +242713,14 @@
       "height": 885101,
       "relation_count": 1,
       "content_type": "text/plain;charset=utf-8"
+    },
+    {
+      "id": "378238e29dc07122526845064cb5b4509d0c7bdb7144fdb9f7541dcb501286c5i0",
+      "title": "aibtc-mcp 1.84.0 smoke test parent",
+      "title_source": "content",
+      "height": 979849,
+      "relation_count": 1,
+      "content_type": "text/plain"
     },
     {
       "id": "378a1c4d86834d44f9c0338b920c32ea37c5321b29c9b2363e54bafdd8611960i0",
