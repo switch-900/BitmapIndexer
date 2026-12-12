@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54227,
-  "total_relations": 2571421,
-  "distinct_targets": 2525366,
-  "updatedAt": "2026-12-12T14:06:11.805Z",
+  "total_relations": 2571423,
+  "distinct_targets": 2525368,
+  "updatedAt": "2026-12-12T14:14:50.670Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -64555,6 +64555,14 @@
       "content_type": null
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 10,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "e3911970fd397bd8835cd92e968bf87a9586247e5bfb4c946171fa2574f476afi0",
       "title": "Cheers by YuZapata",
       "title_source": "content",
@@ -68601,14 +68609,6 @@
       "height": 886449,
       "relation_count": 9,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 9,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "e54136460f9a59fc1681a66e463db4dab22b1739dc9f5fe0f3360daaac937413i10",
@@ -137427,6 +137427,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "ed44c84d774edd1938470643bbf955370d7e47875195a86e1ec3699aa842f758i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979749,
+      "relation_count": 3,
+      "content_type": "image/avif"
+    },
+    {
       "id": "ed7a83ba28ebf6c621dcfca08a4c43b5c004d0b9ba7cd2c9be4ed1e5eb241b46i0",
       "title": "<body><script>",
       "title_source": "content",
@@ -192081,14 +192089,6 @@
       "height": 890890,
       "relation_count": 2,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "ed44c84d774edd1938470643bbf955370d7e47875195a86e1ec3699aa842f758i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979749,
-      "relation_count": 2,
-      "content_type": "image/avif"
     },
     {
       "id": "ed47adc154a296f573c39a0697074c1ea38bce751f526f8e0a49bbb1dd201ec9i0",
