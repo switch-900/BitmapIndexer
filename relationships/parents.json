@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54222,
-  "total_relations": 2571246,
-  "distinct_targets": 2525191,
-  "updatedAt": "2026-12-12T05:15:52.344Z",
+  "total_relations": 2571271,
+  "distinct_targets": 2525216,
+  "updatedAt": "2026-12-12T05:26:45.402Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -3171,11 +3171,19 @@
       "content_type": "image/svg+xml"
     },
     {
+      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
+      "title": "Parent (150 children)",
+      "title_source": "content",
+      "height": 955261,
+      "relation_count": 664,
+      "content_type": "image/avif"
+    },
+    {
       "id": "c6fd88e41b06fd8dc16ad4e9097e3efc824032e5b60c62c65fdefa476530cf12i0",
       "title": "Parent (602 children)",
       "title_source": "content",
       "height": 952008,
-      "relation_count": 651,
+      "relation_count": 653,
       "content_type": "text/plain;charset=utf-8"
     },
     {
@@ -3201,14 +3209,6 @@
       "height": 884846,
       "relation_count": 648,
       "content_type": "text/plain;charset=utf-8"
-    },
-    {
-      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
-      "title": "Parent (150 children)",
-      "title_source": "content",
-      "height": 955261,
-      "relation_count": 645,
-      "content_type": "image/avif"
     },
     {
       "id": "7d43ec1554e5a6f4e3005a3818ee82ed8a49b879364be7b6349aae97e5aa641ai0",
@@ -22251,6 +22251,14 @@
       "content_type": "image/png"
     },
     {
+      "id": "3f43353f9b883809a3755197cc19cbb1ec466650c1ca86a78d22e6a7a8e6518di0",
+      "title": "Parent (33 children)",
+      "title_source": "content",
+      "height": 892198,
+      "relation_count": 40,
+      "content_type": "image/webp"
+    },
+    {
       "id": "428dee4697b4aca7b43d95f4163c51008e3f3d864c973765108cb0ff81233bd1i0",
       "title": "Parent (40 children)",
       "title_source": "content",
@@ -22745,14 +22753,6 @@
       "height": 874297,
       "relation_count": 39,
       "content_type": null
-    },
-    {
-      "id": "3f43353f9b883809a3755197cc19cbb1ec466650c1ca86a78d22e6a7a8e6518di0",
-      "title": "Parent (33 children)",
-      "title_source": "content",
-      "height": 892198,
-      "relation_count": 39,
-      "content_type": "image/webp"
     },
     {
       "id": "41968511ea8229a4ea02181e1f27fb786b4070b8293fbda82329e57923bacc75i0",
@@ -37291,6 +37291,14 @@
       "content_type": "text/plain"
     },
     {
+      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
+      "title": "BOLD RINGS — Previewer",
+      "title_source": "content",
+      "height": 978121,
+      "relation_count": 22,
+      "content_type": "text/html"
+    },
+    {
       "id": "fadec8f5c675dc12a6b7be26f70375b6f8f985955afc74581f7fcb3bc5e00962i0",
       "title": "Parent (22 children)",
       "title_source": "content",
@@ -38801,14 +38809,6 @@
       "height": 824433,
       "relation_count": 21,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
-      "title": "BOLD RINGS — Previewer",
-      "title_source": "content",
-      "height": 978121,
-      "relation_count": 21,
-      "content_type": "text/html"
     },
     {
       "id": "ea4b4353e9af136f3322b0e7f79e5ff2b4d0f02b4633d4b362511ac84b238503i0",
@@ -58835,6 +58835,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "7cf11dbd34bc8b25e8b8f0e90d4707e4ad6a12b1f5427744b5698a73623bc68ci0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 972866,
+      "relation_count": 11,
+      "content_type": "image/png"
+    },
+    {
       "id": "7d1de5427f4b6c0fcd497d14f99c69a0c8722f28d1caa9904adce9cd8a30cba9i0",
       "title": "Parent (11 children)",
       "title_source": "content",
@@ -62617,14 +62625,6 @@
       "height": 830667,
       "relation_count": 10,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "7cf11dbd34bc8b25e8b8f0e90d4707e4ad6a12b1f5427744b5698a73623bc68ci0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 972866,
-      "relation_count": 10,
-      "content_type": "image/png"
     },
     {
       "id": "7cff6873d1de6971a15f6b669604d7f3cf20a3aa90713ac3946f1b4798eb892fi0",
@@ -119075,6 +119075,14 @@
       "content_type": "model/gltf-binary"
     },
     {
+      "id": "133769811ac913f9f3a03087cc1c85de2af7ea8c1749cfaa39581d5b6e0d10c9i0",
+      "title": "ARS MORIENDI",
+      "title_source": "content",
+      "height": 979443,
+      "relation_count": 3,
+      "content_type": "text/html"
+    },
+    {
       "id": "133b14376d149ebd4857f2d6134f724dc21b63467bc96a85db8ddd5b16c70218i0",
       "title": "Parent (3 children)",
       "title_source": "content",
@@ -143505,14 +143513,6 @@
       "height": 869501,
       "relation_count": 2,
       "content_type": "application/json"
-    },
-    {
-      "id": "133769811ac913f9f3a03087cc1c85de2af7ea8c1749cfaa39581d5b6e0d10c9i0",
-      "title": "ARS MORIENDI",
-      "title_source": "content",
-      "height": 979443,
-      "relation_count": 2,
-      "content_type": "text/html"
     },
     {
       "id": "134067559d1461d8c9ef07823d7b0191e120dd4e51d36b35edf5ae6a2ecdbfdbi0",
