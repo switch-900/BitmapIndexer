@@ -1,14 +1,14 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6154669,
-  "updatedAt": "2026-12-12T23:41:28.937Z",
+  "totalRelations": 6154671,
+  "updatedAt": "2026-12-12T23:49:33.442Z",
   "relationTypes": [
     {
       "id": "parents",
       "relation_type": "child",
-      "total_relations": 2571588,
+      "total_relations": 2571590,
       "distinct_sources": 54231,
-      "distinct_targets": 2525533,
+      "distinct_targets": 2525535,
       "file": "relationships/parents.json"
     },
     {
