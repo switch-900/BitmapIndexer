@@ -1,30 +1,30 @@
 {
   "totalRelationTypes": 4,
-  "totalRelations": 6154100,
-  "updatedAt": "2026-12-12T20:43:53.299Z",
+  "totalRelations": 6154606,
+  "updatedAt": "2026-12-12T21:05:44.343Z",
   "relationTypes": [
     {
       "id": "parents",
       "relation_type": "child",
-      "total_relations": 2571523,
+      "total_relations": 2571526,
       "distinct_sources": 54231,
-      "distinct_targets": 2525468,
+      "distinct_targets": 2525471,
       "file": "relationships/parents.json"
     },
     {
       "id": "delegates",
       "relation_type": "delegate",
-      "total_relations": 2389422,
-      "distinct_sources": 14787,
-      "distinct_targets": 2389422,
+      "total_relations": 2389423,
+      "distinct_sources": 14788,
+      "distinct_targets": 2389423,
       "file": "relationships/delegates.json"
     },
     {
       "id": "galleries",
       "relation_type": "gallery",
-      "total_relations": 1189786,
-      "distinct_sources": 1197,
-      "distinct_targets": 910375,
+      "total_relations": 1190288,
+      "distinct_sources": 1198,
+      "distinct_targets": 910877,
       "file": "galleries/gallery-of-galleries.json"
     },
     {

@@ -5,10 +5,10 @@
     "title": "Gallery of Galleries",
     "description": "All detected gallery inscriptions with best-effort extracted titles."
   },
-  "count": 1199,
-  "total_relations": 1189786,
-  "distinct_targets": 910375,
-  "updatedAt": "2026-12-12T20:42:18.903Z",
+  "count": 1200,
+  "total_relations": 1190288,
+  "distinct_targets": 910877,
+  "updatedAt": "2026-12-12T21:04:12.471Z",
   "items": [
     {
       "id": "4d31400adc9b817ad5f0bb7cbae622257ccee1a3c7319b3155a2b8b0cd8fc34fi0",
@@ -9591,10 +9591,18 @@
     {
       "id": "44a2d6594dd5b8f529fa50ab73e218ecb8496058d4bb327e0f99d7c278f5a052i0",
       "title": "RAGE FREAK #1",
-      "title_source": "item-title",
+      "title_source": "content",
       "height": 979869,
       "item_count": 2008,
       "content_type": "image/webp"
+    },
+    {
+      "id": "ef77d43bc4e7fe000ebbf92b80f466dce62137f9f8dd233f6a6872046bcee201i0",
+      "title": "-ALPHA PEPE #1",
+      "title_source": "item-title",
+      "height": 979871,
+      "item_count": 502,
+      "content_type": null
     }
   ]
 }
