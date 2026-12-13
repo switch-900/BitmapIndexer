@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54240,
-  "total_relations": 2571841,
-  "distinct_targets": 2525786,
-  "updatedAt": "2026-12-13T22:02:46.879Z",
+  "total_relations": 2571844,
+  "distinct_targets": 2525789,
+  "updatedAt": "2026-12-13T22:12:05.375Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -7435,6 +7435,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 119,
+      "content_type": "text/html"
+    },
+    {
       "id": "4cba5b0e31c0da6aaf0ba2919dbffa5802a22fe19663f088427b7259d8f0e08fi0",
       "title": "Parent (119 children)",
       "title_source": "content",
@@ -7457,14 +7465,6 @@
       "height": 974771,
       "relation_count": 118,
       "content_type": "application/json"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 118,
-      "content_type": "text/html"
     },
     {
       "id": "6686ac99b7da802024299da0d6ea507a37b703b5053be7672cf4555b2b4ecdaei0",
@@ -38835,6 +38835,14 @@
       "content_type": "image/webp"
     },
     {
+      "id": "ed44c84d774edd1938470643bbf955370d7e47875195a86e1ec3699aa842f758i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979749,
+      "relation_count": 21,
+      "content_type": "image/avif"
+    },
+    {
       "id": "efd1743a05ad262d0c69099cfb4364342d09d9b40966bb466e1c1d05c243a9dfi0",
       "title": "Parent (3 children)",
       "title_source": "content",
@@ -40377,14 +40385,6 @@
       "height": 868849,
       "relation_count": 20,
       "content_type": "image/png"
-    },
-    {
-      "id": "ed44c84d774edd1938470643bbf955370d7e47875195a86e1ec3699aa842f758i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979749,
-      "relation_count": 20,
-      "content_type": "image/avif"
     },
     {
       "id": "f215b464210de2154b03fde9c5463147e5f8cfefd29844d166d7a842aa3cb0f7i0",
@@ -128059,6 +128059,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "776c7e85d05f00f6baf54d90078bd8f59a49df28de4a8a822b74f5749ffbe251i0",
+      "title": "avatar-base",
+      "title_source": "content",
+      "height": 973320,
+      "relation_count": 3,
+      "content_type": "text/plain"
+    },
+    {
       "id": "776cb0e73c3049e80f532f06fc880492b202c1dcc141f643f7499aec81777da8i0",
       "title": "326461.bitmap",
       "title_source": "content",
@@ -167279,14 +167287,6 @@
       "title": "397696.bitmap",
       "title_source": "content",
       "height": 796227,
-      "relation_count": 2,
-      "content_type": "text/plain"
-    },
-    {
-      "id": "776c7e85d05f00f6baf54d90078bd8f59a49df28de4a8a822b74f5749ffbe251i0",
-      "title": "avatar-base",
-      "title_source": "content",
-      "height": 973320,
       "relation_count": 2,
       "content_type": "text/plain"
     },
