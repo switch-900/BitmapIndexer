@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54234,
-  "total_relations": 2571696,
-  "distinct_targets": 2525641,
-  "updatedAt": "2026-12-13T06:30:47.357Z",
+  "total_relations": 2571716,
+  "distinct_targets": 2525661,
+  "updatedAt": "2026-12-13T06:38:36.709Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -2843,6 +2843,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
+      "title": "Parent (150 children)",
+      "title_source": "content",
+      "height": 955261,
+      "relation_count": 814,
+      "content_type": "image/avif"
+    },
+    {
       "id": "fd642b72e93546e747474a301b745a3746ebb82f6d7e1fbd6778ae60ab579728i0",
       "title": "<script>async function fflateCallback(){const t=document.createElement(\"style\");t.textContent=\"\\n body {\\n margin: 0;\\n }\\n\",document.head.appendChild(t),n1=document.createElement(\"script\"),n1.innerHT",
       "title_source": "content",
@@ -2905,14 +2913,6 @@
       "height": 858333,
       "relation_count": 798,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
-      "title": "Parent (150 children)",
-      "title_source": "content",
-      "height": 955261,
-      "relation_count": 795,
-      "content_type": "image/avif"
     },
     {
       "id": "64094454dbbe69802dc174be20efb8b9ef4f1b9b920a8e350064c1772e466ae0i0",
@@ -7939,6 +7939,14 @@
       "content_type": "text/html;charset=utf-8"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 104,
+      "content_type": "text/html"
+    },
+    {
       "id": "d4de6b44147dcc97e19294d5982d4f16910de833f5ad2771d150e07965013b13i0",
       "title": "<svg viewBox=\"0 0 100 100\" height=\"100%\" width=\"100%\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\">",
       "title_source": "content",
@@ -7953,14 +7961,6 @@
       "height": 813382,
       "relation_count": 104,
       "content_type": "image/jpeg"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 103,
-      "content_type": "text/html"
     },
     {
       "id": "4ddcc7f2b3f167c0758d298364193dd8da966a9aca05b11f63cfc500ba7b0177i0",
