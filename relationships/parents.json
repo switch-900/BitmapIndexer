@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54240,
-  "total_relations": 2571846,
-  "distinct_targets": 2525791,
-  "updatedAt": "2026-12-13T22:57:38.810Z",
+  "total_relations": 2571848,
+  "distinct_targets": 2525793,
+  "updatedAt": "2026-12-13T23:11:55.994Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -7315,6 +7315,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 121,
+      "content_type": "text/html"
+    },
+    {
       "id": "5a47b8e016256f278e1ff20f52336cd4041e985a62d6844194064a5be07a937ci0",
       "title": "Parent (7 children)",
       "title_source": "content",
@@ -7353,14 +7361,6 @@
       "height": 928985,
       "relation_count": 120,
       "content_type": "image/avif"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 120,
-      "content_type": "text/html"
     },
     {
       "id": "3638fd67f40cfe620edc23b8b3897c859bc2fe305e86f739b39d1ce02e3c3666i0",
@@ -33811,6 +33811,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
+      "title": "BOLD RINGS — Previewer",
+      "title_source": "content",
+      "height": 978121,
+      "relation_count": 25,
+      "content_type": "text/html"
+    },
+    {
       "id": "ed64da185663dc79d67f909c1b3554ae9b8ea415a5eef51a92b5594d6dc00a10i0",
       "title": "Parent (25 children)",
       "title_source": "content",
@@ -34985,14 +34993,6 @@
       "height": 839933,
       "relation_count": 24,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "ea037d33ac8af48548bc06571bb4b8fad02efea1bea61892e154fbcf1ed9220ci0",
-      "title": "BOLD RINGS — Previewer",
-      "title_source": "content",
-      "height": 978121,
-      "relation_count": 24,
-      "content_type": "text/html"
     },
     {
       "id": "eac9cfb0fbe96047e11691d9dd2ff7f08b9c9ee8c730ed64b5de66b9b2369988i0",
