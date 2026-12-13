@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54232,
-  "total_relations": 2571629,
-  "distinct_targets": 2525574,
-  "updatedAt": "2026-12-13T02:31:53.165Z",
+  "total_relations": 2571633,
+  "distinct_targets": 2525578,
+  "updatedAt": "2026-12-13T02:39:02.180Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -9979,6 +9979,14 @@
       "content_type": "image/jpeg"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 89,
+      "content_type": "text/html"
+    },
+    {
       "id": "65312042aa6db04bc073a8d1daa2ff9e9809e98aac4328892c1687a0e1ea3c9bi0",
       "title": "Parent (89 children)",
       "title_source": "content",
@@ -10033,14 +10041,6 @@
       "height": 824538,
       "relation_count": 88,
       "content_type": "text/html;charset=utf-8"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 88,
-      "content_type": "text/html"
     },
     {
       "id": "3bc7ff381f87d86641c7e41839e45395f7fc7de8af6ec94b436a012b148832a5i0",
@@ -11811,6 +11811,14 @@
       "content_type": "text/plain;charset=utf-8"
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 71,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "025107e06ac442f014c09a73cd97372f69619edd00dbeacca0aac55c75efe3ffi0",
       "title": "Parent (70 children)",
       "title_source": "content",
@@ -12153,14 +12161,6 @@
       "height": 975669,
       "relation_count": 69,
       "content_type": "application/json"
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 69,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "e7aaf9b00aa3774df1f4fe8f6fb63dc4a13463190e43b13e33c5f2e108709aa5i0",
