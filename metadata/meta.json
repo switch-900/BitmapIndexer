@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T14:27:00.308Z",
+  "generated_at": "2026-12-13T14:35:53.316Z",
   "format": "metadata-dedup-v2",
   "source": "ord:/r/metadata/{inscription_id}",
   "scan_complete": true,
-  "scanned_count": 128604972,
-  "total_inscriptions": 128604972,
-  "next_row_id": 158867748,
-  "ord_tip": 979987,
-  "count": 1729966,
+  "scanned_count": 128605046,
+  "total_inscriptions": 128605046,
+  "next_row_id": 158867822,
+  "ord_tip": 979988,
+  "count": 1729969,
   "rows_per_file": 50000,
   "files": [
     {
@@ -215,10 +215,10 @@
       "count": 50000
     },
     {
-      "file": "inscriptions-1700000-1729965.json",
+      "file": "inscriptions-1700000-1729968.json",
       "start_index": 1700000,
-      "end_index": 1729965,
-      "count": 29966
+      "end_index": 1729968,
+      "count": 29969
     }
   ]
 }
