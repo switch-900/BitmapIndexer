@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54231,
-  "total_relations": 2571610,
-  "distinct_targets": 2525555,
-  "updatedAt": "2026-12-13T00:53:33.373Z",
+  "total_relations": 2571612,
+  "distinct_targets": 2525557,
+  "updatedAt": "2026-12-13T01:01:02.239Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -2695,7 +2695,7 @@
       "title": "Parent (1 children)",
       "title_source": "content",
       "height": 972239,
-      "relation_count": 956,
+      "relation_count": 957,
       "content_type": "image/svg+xml"
     },
     {
@@ -13915,6 +13915,14 @@
       "content_type": null
     },
     {
+      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
+      "title": "Parent (1 children)",
+      "title_source": "content",
+      "height": 979769,
+      "relation_count": 59,
+      "content_type": "image/svg+xml"
+    },
+    {
       "id": "18ad391eae723826e0fec14b76b43cc58e08bbabe765a4aaff194976fe8e8fa2i0",
       "title": "!function(e){\"use strict\";function t(e,t){return Math.hypot(e,t)}const a={chevron(e,t){e.beginPath(),e.moveTo(t,0),e.lineTo(.6*-t,.55*t),e.lineTo(.25*-t,0),e.lineTo(.6*-t,.55*-t),e.closePath(),e.fill(",
       "title_source": "content",
@@ -14097,14 +14105,6 @@
       "height": 874312,
       "relation_count": 58,
       "content_type": null
-    },
-    {
-      "id": "e38f885afbd78f636952e666e5b11762962217958cd4a36875911b1805d8b719i0",
-      "title": "Parent (1 children)",
-      "title_source": "content",
-      "height": 979769,
-      "relation_count": 58,
-      "content_type": "image/svg+xml"
     },
     {
       "id": "fdb175e71a12fc66b6b8e961fb52cde18cccc28b6ddcbcccd941dc3e049249f1i0",
