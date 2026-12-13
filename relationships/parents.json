@@ -6,9 +6,9 @@
     "description": "All inscriptions that currently act as parents in parent/child relationships."
   },
   "count": 54238,
-  "total_relations": 2571804,
-  "distinct_targets": 2525749,
-  "updatedAt": "2026-12-13T17:57:11.061Z",
+  "total_relations": 2571820,
+  "distinct_targets": 2525765,
+  "updatedAt": "2026-12-13T18:05:27.407Z",
   "items": [
     {
       "id": "7a65684b24f4d3c63f17f2754e2c4d0c25446b76212f5891b2c680f546051bf9i0",
@@ -2803,20 +2803,20 @@
       "content_type": "image/png"
     },
     {
+      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
+      "title": "Parent (150 children)",
+      "title_source": "content",
+      "height": 955261,
+      "relation_count": 883,
+      "content_type": "image/avif"
+    },
+    {
       "id": "3c3131e4eead2ba7e1b82e0c3d267664540233132078b5ca77960765511153cdi0",
       "title": "Parent (880 children)",
       "title_source": "content",
       "height": 858790,
       "relation_count": 880,
       "content_type": "image/gif"
-    },
-    {
-      "id": "c0de2afc06f0489ea5328e1f24c7af006ffc777dca83267a713d8374824bdfc2i0",
-      "title": "Parent (150 children)",
-      "title_source": "content",
-      "height": 955261,
-      "relation_count": 868,
-      "content_type": "image/avif"
     },
     {
       "id": "b1adedc9e112adda1a42b56c8eacfb3d21c1a90843a1f872a4dae26f0a27543bi0",
@@ -7851,6 +7851,14 @@
       "content_type": "image/png"
     },
     {
+      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
+      "title": "1337 REMIX LAB",
+      "title_source": "content",
+      "height": 979140,
+      "relation_count": 107,
+      "content_type": "text/html"
+    },
+    {
       "id": "3cafb5616edd5811308c6976d3b8b83ae399213ad5e2ab62166d79587d11a0cci0",
       "title": "Parent (106 children)",
       "title_source": "content",
@@ -7873,14 +7881,6 @@
       "height": 857700,
       "relation_count": 107,
       "content_type": "image/png"
-    },
-    {
-      "id": "33a69dcabe0648e192587b9be06507da4e5fe8dc5e7f6941344a14e1f1b7f01fi0",
-      "title": "1337 REMIX LAB",
-      "title_source": "content",
-      "height": 979140,
-      "relation_count": 106,
-      "content_type": "text/html"
     },
     {
       "id": "53d885d1aa07f481ae4d5e1976fc3b8a230c8dafe0f94167dfc02ebc2b9b071ai0",
